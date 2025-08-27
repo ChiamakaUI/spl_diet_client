@@ -34,7 +34,7 @@ The diet client works by:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/spl_diet_client.git
+git clone https://github.com/ChiamakaUI/spl_diet_client.git
 cd spl_diet_client
 
 # Build the project
